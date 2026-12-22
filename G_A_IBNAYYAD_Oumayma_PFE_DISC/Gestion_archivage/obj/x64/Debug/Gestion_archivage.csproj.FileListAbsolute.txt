@@ -1,0 +1,155 @@
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\bin\x64\Debug\Gestion_archivage.exe.config
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\bin\x64\Debug\Gestion_archivage.exe
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\bin\x64\Debug\Gestion_archivage.pdb
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\bin\x64\Debug\EPPlus.Core.Extensions.dll
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\bin\x64\Debug\EPPlus.dll
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\bin\x64\Debug\EPPlus.Interfaces.dll
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\bin\x64\Debug\EPPlus.System.Drawing.dll
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\bin\x64\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\bin\x64\Debug\System.Buffers.dll
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\bin\x64\Debug\System.ComponentModel.Annotations.dll
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\bin\x64\Debug\System.Memory.dll
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\bin\x64\Debug\System.Numerics.Vectors.dll
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\bin\x64\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\bin\x64\Debug\EPPlus.xml
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\bin\x64\Debug\EPPlus.Core.Extensions.xml
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\bin\x64\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\bin\x64\Debug\System.Buffers.xml
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\bin\x64\Debug\System.Memory.xml
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\bin\x64\Debug\System.Numerics.Vectors.xml
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\bin\x64\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\obj\x64\Debug\Gestion_archivage.csproj.AssemblyReference.cache
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\obj\x64\Debug\Gestion_archivage.AboutBox1.resources
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\obj\x64\Debug\Gestion_archivage.Form1.resources
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\obj\x64\Debug\Gestion_archivage.MDIParent1.resources
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\obj\x64\Debug\Gestion_archivage.Menu.resources
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\obj\x64\Debug\Gestion_archivage.MenuForm.resources
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\obj\x64\Debug\Gestion_archivage.Properties.Resources.resources
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\obj\x64\Debug\Gestion_archivage.csproj.GenerateResource.cache
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\obj\x64\Debug\Gestion_archivage.csproj.CoreCompileInputs.cache
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\obj\x64\Debug\Gestion_archivage.csproj.CopyComplete
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\obj\x64\Debug\Gestion_archivage.exe
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\obj\x64\Debug\Gestion_archivage.pdb
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\obj\x64\Debug\Gestion_archivage.Ajouter_des_utilisateurs.resources
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\bin\x64\Debug\BouncyCastle.Crypto.dll
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\bin\x64\Debug\itextsharp.dll
+C:\Users\pl\source\repos\Gestion_archivage\Gestion_archivage\bin\x64\Debug\itextsharp.xml
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\Gestion_archivage.exe.config
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\Gestion_archivage.exe
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\Gestion_archivage.pdb
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\BouncyCastle.Crypto.dll
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\EPPlus.Core.Extensions.dll
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\EPPlus.dll
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\EPPlus.Interfaces.dll
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\EPPlus.System.Drawing.dll
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\itextsharp.dll
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\System.Buffers.dll
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\System.ComponentModel.Annotations.dll
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\System.Memory.dll
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\System.Numerics.Vectors.dll
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\EPPlus.xml
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\EPPlus.Core.Extensions.xml
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\itextsharp.xml
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\System.Buffers.xml
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\System.Memory.xml
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\System.Numerics.Vectors.xml
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\obj\x64\Debug\Gestion_archivage.csproj.AssemblyReference.cache
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\obj\x64\Debug\Gestion_archivage.AboutBox1.resources
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\obj\x64\Debug\Gestion_archivage.Ajouter_des_utilisateurs.resources
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\obj\x64\Debug\Gestion_archivage.Form1.resources
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\obj\x64\Debug\Gestion_archivage.MDIParent1.resources
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\obj\x64\Debug\Gestion_archivage.Menu.resources
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\obj\x64\Debug\Gestion_archivage.MenuForm.resources
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\obj\x64\Debug\Gestion_archivage.Properties.Resources.resources
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\obj\x64\Debug\Gestion_archivage.csproj.GenerateResource.cache
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\obj\x64\Debug\Gestion_archivage.csproj.CoreCompileInputs.cache
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\obj\x64\Debug\Gestion_archivage.csproj.CopyComplete
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\obj\x64\Debug\Gestion_archivage.exe
+C:\Users\pl\source\repos\Gestion_archivage - Copie (2)\Gestion_archivage\obj\x64\Debug\Gestion_archivage.pdb
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\Gestion_archivage.exe.config
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\Gestion_archivage.exe
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\Gestion_archivage.pdb
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\BouncyCastle.Crypto.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\EPPlus.Core.Extensions.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\EPPlus.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\EPPlus.Interfaces.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\EPPlus.System.Drawing.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\itextsharp.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\System.Buffers.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\System.ComponentModel.Annotations.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\System.Memory.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\System.Numerics.Vectors.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\EPPlus.xml
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\EPPlus.Core.Extensions.xml
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\itextsharp.xml
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\System.Buffers.xml
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\System.Memory.xml
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\System.Numerics.Vectors.xml
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\obj\x64\Debug\Gestion_archivage.csproj.AssemblyReference.cache
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\obj\x64\Debug\Gestion_archivage.AboutBox1.resources
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\obj\x64\Debug\Gestion_archivage.Ajouter_des_utilisateurs.resources
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\obj\x64\Debug\Gestion_archivage.Form1.resources
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\obj\x64\Debug\Gestion_archivage.MDIParent1.resources
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\obj\x64\Debug\Gestion_archivage.Menu.resources
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\obj\x64\Debug\Gestion_archivage.MenuForm.resources
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\obj\x64\Debug\Gestion_archivage.Properties.Resources.resources
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\obj\x64\Debug\Gestion_archivage.csproj.GenerateResource.cache
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\obj\x64\Debug\Gestion_archivage.csproj.CoreCompileInputs.cache
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\obj\x64\Debug\Gestion_archivage.csproj.CopyComplete
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\obj\x64\Debug\Gestion_archivage.exe
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\obj\x64\Debug\Gestion_archivage.pdb
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\obj\x64\Debug\Gestion_archivage.Menu_U.resources
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\obj\x64\Debug\Gestion_archivage.MesAjouts.resources
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\obj\x64\Debug\Gestion_archivage.Dossier.resources
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\DocumentFormat.OpenXml.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\Microsoft.Extensions.Options.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\PdfSharp.Charting.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\PdfSharp.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\PdfSharp.Quality.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\PdfSharp.Snippets.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\PdfSharp.System.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\PdfSharp.WPFonts.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\System.ValueTuple.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\DocumentFormat.OpenXml.xml
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\Microsoft.Extensions.Options.xml
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\PdfSharp.pdb
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\PdfSharp.xml
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\PdfSharp.Charting.pdb
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\PdfSharp.Charting.xml
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\PdfSharp.Quality.pdb
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\PdfSharp.Quality.xml
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\PdfSharp.Snippets.pdb
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\PdfSharp.System.pdb
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\PdfSharp.System.xml
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\PdfSharp.WPFonts.pdb
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\PdfSharp.WPFonts.xml
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\System.ValueTuple.xml
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\de\PdfSharp.resources.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\bin\x64\Debug\de\PdfSharp.Charting.resources.dll
+C:\Users\pl\Desktop\Gestion_archivage - Copie (2)\Gestion_archivage\obj\x64\Debug\Gestion_archivage.Bulletin.resources

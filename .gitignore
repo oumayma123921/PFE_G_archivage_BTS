@@ -1,0 +1,6 @@
+*.mp4
+vendor/
+tcpdf/
+tcpdf_6_3_2/
+documents/
+vendor/

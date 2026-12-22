@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.33027.164
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Gestion_archivage", "Gestion_archivage\Gestion_archivage.csproj", "{1648D4FB-DFD8-4FE6-A3A5-EAAF74F2E926}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1648D4FB-DFD8-4FE6-A3A5-EAAF74F2E926}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1648D4FB-DFD8-4FE6-A3A5-EAAF74F2E926}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1648D4FB-DFD8-4FE6-A3A5-EAAF74F2E926}.Debug|x64.ActiveCfg = Debug|x64
+		{1648D4FB-DFD8-4FE6-A3A5-EAAF74F2E926}.Debug|x64.Build.0 = Debug|x64
+		{1648D4FB-DFD8-4FE6-A3A5-EAAF74F2E926}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1648D4FB-DFD8-4FE6-A3A5-EAAF74F2E926}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1648D4FB-DFD8-4FE6-A3A5-EAAF74F2E926}.Release|x64.ActiveCfg = Release|x64
+		{1648D4FB-DFD8-4FE6-A3A5-EAAF74F2E926}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8BD739E9-FC58-4466-9360-26CB29960910}
+	EndGlobalSection
+EndGlobal
